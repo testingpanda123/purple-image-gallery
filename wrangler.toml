@@ -1,0 +1,9 @@
+name = "imagelibrarywithz"
+main = "worker.js"
+compatibility_date = "2024-10-01"
+
+[assets]
+# Directory with the built Vite files
+directory = "./dist"
+# Binding name used inside worker.js
+binding = "ASSETS"
